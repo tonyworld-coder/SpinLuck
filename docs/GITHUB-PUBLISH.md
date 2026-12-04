@@ -1,59 +1,69 @@
 # Publishing this repo to GitHub
 
-One-time setup after creating an empty repository on GitHub.
+Repository target: **https://github.com/tonyworld-coder/SpinLuck**
 
-## 1. Create the remote
+## Status
 
-On GitHub: **New repository** → name e.g. `SpinLuck` → **do not** add README if this folder already has one.
+Local `main` has an initial commit. Push when `gh` is logged in on your machine.
 
-## 2. Git identity (once per machine or per repo)
+## 1. Log in to GitHub CLI (once)
 
-Git needs your name and email for commits. Use the **same email as your GitHub account** (or your GitHub noreply address).
+In **PowerShell** or **Cursor terminal** (same machine):
 
 ```powershell
-# Repo only (recommended):
-cd C:\laragon\www\SpinLuck
-git config user.name "Your Full Name"
-git config user.email "you@example.com"
+gh auth login
 ```
 
-## 3. Commit and push (PowerShell)
+Choose: **GitHub.com** → **HTTPS** → **Yes** to Git credentials → **Login with a web browser**.
 
-The repo is already initialized on `main` with files staged. From the project root:
+Verify:
+
+```powershell
+gh auth status
+```
+
+> Logging into github.com in a browser is not enough — the **CLI** must show “Logged in”.
+
+## 2. Create repo and push (one command)
+
+From the project root:
 
 ```powershell
 cd C:\laragon\www\SpinLuck
+powershell -ExecutionPolicy Bypass -File .\scripts\publish-to-github.ps1
+```
 
-# Review what will be committed — must NOT list .env, vendor, node_modules
-git status
+This creates **tonyworld-coder/SpinLuck** (public) if missing, sets `origin`, and pushes `main`.
 
-git commit -m "Initial commit: SpinLuck Laravel API + React SPA"
+### Manual alternative
 
+```powershell
+cd C:\laragon\www\SpinLuck
+gh repo create SpinLuck --public --description "Full-stack game lobby platform — Laravel API + React SPA"
 git remote add origin https://github.com/tonyworld-coder/SpinLuck.git
 git push -u origin main
 ```
 
 Use SSH if you prefer: `git@github.com:tonyworld-coder/SpinLuck.git`
 
-## 4. Before every push
+## 3. Before every push
 
 ```powershell
 git status
 ```
 
-Confirm no:
+Confirm no `backend/.env`, `frontend/.env`, `vendor/`, or `node_modules/`.
 
-- `backend/.env`, `frontend/.env`
-- `backend/vendor/`, `frontend/node_modules/`
-- PalmPay / Paystack private keys in tracked files
-
-## 5. For recruiters
+## 4. For recruiters
 
 - Pin the repo on your GitHub profile.
-- Point to [README.md](../README.md) and [LOCAL-SETUP.md](./LOCAL-SETUP.md).
-- Optional: add screenshots under `docs/screenshots/` and link them from the README.
+- Link: https://github.com/tonyworld-coder/SpinLuck
+- Clone instructions: [LOCAL-SETUP.md](./LOCAL-SETUP.md)
 
-## 6. Private vs public
+## 5. Private vs public
 
-- **Public** — easy for HR to open; safe only after the checks above.
-- **Private** — invite reviewers with read access; link still works on your CV.
+To switch to private after creation:
+
+```powershell
+gh repo edit tonyworld-coder/SpinLuck --visibility private
+```
