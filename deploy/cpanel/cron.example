@@ -1,0 +1,25 @@
+# LiteHost / cPanel crons for SpinLuck (API site)
+#
+# Set both to run every minute (* * * * *).
+# Replace paths with your real home + document paths from SSH `pwd`.
+#
+# Example layout after deploy:
+#   ~/spinluck/backend   → Laravel (api.domain.com document root = .../backend/public)
+#   ~/spinluck/frontend  → optional holding area; public site uses uploaded dist files
+
+# 1) Laravel scheduler (lobby finalize every minute)
+* * * * * cd /home/USERNAME/spinluck/backend && /usr/bin/php artisan schedule:run >> /dev/null 2>&1
+
+# 2) Queue drain (LiteHost / shared hosting — no Supervisor)
+# Processes delayed spin stages + notifications. Jobs wait until the next minute tick.
+* * * * * cd /home/USERNAME/spinluck/backend && /usr/bin/php artisan queue:work database --stop-when-empty --max-time=55 --tries=5 --sleep=1 >> /dev/null 2>&1
+
+# Notes:
+# - Confirm `php` path with `which php` over SSH (may be php8.2, php82, etc.).
+#  - QUEUE_CONNECTION=database must be set in backend/.env
+# - Never run two overlapping long workers if the host kills parallel crons —
+#   --max-time=55 keeps each run under one minute.
+#
+# Game-feel note:
+# Stage jobs use an ~8s delay in code. With minute crons, stages often advance
+# on each cron tick (~up to 60s). Validate during your LiteHost trial.

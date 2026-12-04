@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("spinluck-theme");
+          var dark =
+            t === "dark" ||
+            (t !== "light" &&
+              window.matchMedia("(prefers-color-scheme: dark)").matches);
+          if (dark) document.documentElement.classList.add("dark");
+        } catch (e) {}
+      })();
+    </script>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#4F46E5" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="SpinLuck — join lobbies, spin live with players, and win real prizes." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://spinluck.ng/" />
+    <meta property="og:title" content="SpinLuck — spin, play, win" />
+    <meta property="og:description" content="Join game lobbies, watch the spin live, and compete for prizes on SpinLuck.ng" />
+    <meta property="og:site_name" content="SpinLuck" />
+    <meta property="og:image" content="https://spinluck.ng/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="SpinLuck — spin, play, win on spinluck.ng" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SpinLuck — spin, play, win" />
+    <meta name="twitter:description" content="Join game lobbies, watch the spin live, and compete for prizes on SpinLuck.ng" />
+    <meta name="twitter:image" content="https://spinluck.ng/og-image.png" />
+    <title>SpinLuck</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,345 @@
+/* Auth pages */
+.auth-shell {
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+}
+
+html.dark .auth-shell {
+  background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 45%, #312e81 100%);
+}
+
+html.dark .auth-shell .auth-card {
+  background-color: rgb(30 41 59);
+  color: rgb(241 245 249);
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.45);
+}
+
+html.dark .auth-shell .text-gray-500 {
+  color: rgb(148 163 184);
+}
+
+html.dark .auth-shell input,
+html.dark .auth-shell textarea,
+html.dark .auth-shell select {
+  background-color: rgb(15 23 42);
+  border-color: rgb(71 85 105);
+  color: rgb(248 250 252);
+}
+
+html.dark .auth-shell input::placeholder,
+html.dark .auth-shell textarea::placeholder {
+  color: rgb(100 116 139);
+}
+
+/* App shell (MainLayout) — separate sidebar from page body */
+html.dark .sidebar {
+  background: #020617;
+  border-right: 1px solid #334155;
+  box-shadow: 4px 0 24px rgb(0 0 0 / 0.35);
+}
+
+html.dark .main-content {
+  background: #1e293b;
+  color: #f1f5f9;
+}
+
+html.dark .mobile-topbar {
+  background: #1e293b;
+  border-bottom-color: #334155;
+  color: #f1f5f9;
+}
+
+html.dark .desktop-topbar-actions {
+  background: #1e293b;
+  border-bottom-color: #334155;
+}
+
+html.dark .mobile-menu-btn {
+  background: #334155;
+  color: #f1f5f9;
+}
+
+html.dark .navbar-wallet-balance {
+  color: #6ee7b7;
+  background: linear-gradient(180deg, rgb(6 78 59) 0%, rgb(4 47 46) 100%);
+  border-color: rgb(16 185 129 / 0.45);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+html.dark .navbar-wallet-balance:hover {
+  color: #ecfdf5;
+  background: linear-gradient(180deg, rgb(6 95 70) 0%, rgb(4 120 87) 100%);
+  border-color: rgb(52 211 153 / 0.65);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+}
+
+/* Common Tailwind utility overrides inside the app */
+html.dark .bg-white {
+  background-color: rgb(30 41 59);
+}
+
+html.dark .bg-gray-50 {
+  background-color: rgb(15 23 42);
+}
+
+html.dark .bg-gray-100 {
+  background-color: rgb(30 41 59);
+}
+
+html.dark .bg-gray-200 {
+  background-color: rgb(51 65 85);
+}
+
+html.dark .text-gray-900,
+html.dark .text-gray-800,
+html.dark .text-gray-700 {
+  color: rgb(241 245 249);
+}
+
+html.dark .text-gray-600 {
+  color: rgb(203 213 225);
+}
+
+html.dark .text-gray-500 {
+  color: rgb(148 163 184);
+}
+
+html.dark .text-gray-400 {
+  color: rgb(148 163 184);
+}
+
+html.dark .border-gray-100,
+html.dark .border-gray-200,
+html.dark .border-gray-300 {
+  border-color: rgb(51 65 85);
+}
+
+html.dark .divide-gray-100 > :not([hidden]) ~ :not([hidden]),
+html.dark .divide-gray-200 > :not([hidden]) ~ :not([hidden]) {
+  border-color: rgb(51 65 85);
+}
+
+html.dark .shadow-md,
+html.dark .shadow-lg,
+html.dark .shadow-xl,
+html.dark .shadow-2xl {
+  --tw-shadow-color: rgb(0 0 0 / 0.35);
+}
+
+html.dark .ring-offset-2 {
+  --tw-ring-offset-color: rgb(15 23 42);
+}
+
+html.dark input:not([type="checkbox"]):not([type="radio"]),
+html.dark textarea,
+html.dark select {
+  background-color: rgb(15 23 42);
+  border-color: rgb(71 85 105);
+  color: rgb(248 250 252);
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: rgb(100 116 139);
+}
+
+html.dark .hover\:bg-gray-50:hover {
+  background-color: rgb(51 65 85);
+}
+
+html.dark .hover\:bg-gray-100:hover {
+  background-color: rgb(51 65 85);
+}
+
+html.dark .bg-indigo-50 {
+  background-color: rgb(30 41 59);
+}
+
+html.dark .border-indigo-100 {
+  border-color: rgb(99 102 241 / 0.35);
+}
+
+html.dark .text-indigo-950,
+html.dark .text-indigo-900,
+html.dark .text-indigo-900\/90 {
+  color: rgb(226 232 240);
+}
+
+html.dark .text-indigo-600 {
+  color: rgb(165 180 252);
+}
+
+html.dark .text-indigo-700,
+html.dark .text-indigo-800 {
+  color: rgb(199 210 254);
+}
+
+html.dark .bg-indigo-100 {
+  background-color: rgb(49 46 129);
+}
+
+html.dark .hover\:bg-indigo-100:hover {
+  background-color: rgb(67 56 202);
+}
+
+html.dark .hover\:bg-indigo-200:hover {
+  background-color: rgb(79 70 229);
+}
+
+html.dark .border-indigo-200,
+html.dark .border-indigo-300 {
+  border-color: rgb(129 140 248 / 0.45);
+}
+
+html.dark .hover\:bg-indigo-700:hover {
+  background-color: rgb(79 70 229);
+}
+
+html.dark .hover\:bg-green-700:hover {
+  background-color: rgb(21 128 61);
+}
+
+/* Primary CTAs on celebration modals — keep light button readable in dark mode */
+.celebration-cta-light {
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+.celebration-cta-light:hover {
+  background-color: #f1f5f9;
+}
+
+html.dark .celebration-cta-light {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+}
+
+html.dark .celebration-cta-light:hover {
+  background-color: #e2e8f0 !important;
+  color: #0f172a !important;
+}
+
+/* Getting started callout — links stay bright on dark slate */
+html.dark .getting-started-panel {
+  background: linear-gradient(
+    135deg,
+    rgb(30 41 59) 0%,
+    rgb(30 27 75) 100%
+  );
+  border-color: rgb(129 140 248 / 0.35);
+  color: rgb(226 232 240);
+}
+
+html.dark .getting-started-panel h2 {
+  color: rgb(248 250 252);
+}
+
+html.dark .getting-started-panel ol {
+  color: rgb(203 213 225);
+}
+
+html.dark .getting-started-panel a {
+  color: rgb(196 181 253);
+}
+
+html.dark .getting-started-panel a:hover {
+  color: rgb(221 214 254);
+}
+
+html.dark .bg-red-50 {
+  background-color: rgb(69 10 10);
+}
+
+html.dark .bg-red-100 {
+  background-color: rgb(127 29 29);
+}
+
+html.dark .text-red-600,
+html.dark .text-red-700,
+html.dark .text-red-800,
+html.dark .text-red-900 {
+  color: rgb(254 202 202);
+}
+
+html.dark .bg-green-50 {
+  background-color: rgb(6 44 34);
+}
+
+html.dark .bg-green-100 {
+  background-color: rgb(20 83 45);
+}
+
+html.dark .text-green-700,
+html.dark .text-green-800 {
+  color: rgb(187 247 208);
+}
+
+html.dark .bg-yellow-50 {
+  background-color: rgb(66 56 14);
+}
+
+html.dark .bg-yellow-100 {
+  background-color: rgb(113 63 18);
+}
+
+html.dark .text-yellow-700,
+html.dark .text-yellow-800,
+html.dark .text-yellow-900 {
+  color: rgb(253 230 138);
+}
+
+html.dark .border-red-200,
+html.dark .border-red-400 {
+  border-color: rgb(248 113 113 / 0.55);
+}
+
+html.dark .border-yellow-300 {
+  border-color: rgb(250 204 21 / 0.45);
+}
+
+html.dark .border-green-200 {
+  border-color: rgb(74 222 128 / 0.45);
+}
+
+.announcement-banner--info {
+  background: rgb(238 242 255);
+  border: 1px solid rgb(199 210 254);
+  color: rgb(30 27 75);
+}
+
+.announcement-banner--success {
+  background: rgb(220 252 231);
+  border: 1px solid rgb(134 239 172);
+  color: rgb(20 83 45);
+}
+
+.announcement-banner--warning {
+  background: rgb(254 243 199);
+  border: 1px solid rgb(252 211 77);
+  color: rgb(120 53 15);
+}
+
+html.dark .announcement-banner--info {
+  background: rgb(30 27 75);
+  border-color: rgb(67 56 202);
+  color: rgb(224 231 255);
+}
+
+html.dark .announcement-banner--success {
+  background: rgb(6 78 59);
+  border-color: rgb(16 185 129);
+  color: rgb(209 250 229);
+}
+
+html.dark .announcement-banner--warning {
+  background: rgb(69 26 3);
+  border-color: rgb(245 158 11);
+  color: rgb(254 243 199);
+}
+
+.announcement-banner-dismiss:hover {
+  opacity: 0.75;
+}
+
+html.dark .referral-panel {
+  box-shadow: 0 10px 40px rgb(0 0 0 / 0.35);
+}

@@ -1,0 +1,44 @@
+.duel-color-btn {
+  border: 2px solid rgb(229 231 235);
+  background: rgb(255 255 255);
+}
+
+.dark .duel-color-btn {
+  border-color: rgb(71 85 105);
+  background: rgb(15 23 42 / 0.3);
+}
+
+.duel-color-btn[data-selected="true"] {
+  border-color: #4f46e5 !important;
+  background: #eef2ff !important;
+  box-shadow:
+    0 0 0 3px rgba(79, 70, 229, 0.35),
+    0 4px 14px rgba(79, 70, 229, 0.15);
+  transform: scale(1.02);
+}
+
+.dark .duel-color-btn[data-selected="true"] {
+  background: rgba(49, 46, 129, 0.45) !important;
+  box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.45);
+}
+
+.duel-color-btn[data-taken="true"] {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.duel-stake-live {
+  animation: duelStakeLivePulse 1.4s ease-in-out infinite;
+}
+
+@keyframes duelStakeLivePulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scale(0.96);
+  }
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SpinLuck">
+  <rect width="64" height="64" rx="14" fill="#5B21B6"/>
+  <circle cx="32" cy="34" r="18" fill="#312E81"/>
+  <path fill="#FFFFFF" d="M32 34 L32 16 A18 18 0 0 1 50 34 Z"/>
+  <path fill="#C7D2FE" d="M32 34 L50 34 A18 18 0 0 1 32 52 Z"/>
+  <path fill="#FFFFFF" d="M32 34 L32 52 A18 18 0 0 1 14 34 Z"/>
+  <path fill="#C7D2FE" d="M32 34 L14 34 A18 18 0 0 1 32 16 Z"/>
+  <circle cx="32" cy="34" r="18" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+  <circle cx="32" cy="34" r="5" fill="#FBBF24"/>
+  <circle cx="32" cy="34" r="2" fill="#FFFFFF"/>
+  <path fill="#FBBF24" d="M32 27 L28 16 L36 16 Z"/>
+</svg>

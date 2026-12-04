@@ -1,0 +1,267 @@
+.player-dashboard-tonyworld {
+  --tony-purple: #4c1d95;
+  --tony-purple-mid: #5b21b6;
+  --tony-purple-card: #3b0764;
+  margin: -8px -24px 0;
+  padding-bottom: 8px;
+}
+
+@media (min-width: 1024px) {
+  .player-dashboard-tonyworld {
+    margin: -16px 0 0;
+    max-width: 960px;
+  }
+}
+
+.tonyworld-header {
+  background: linear-gradient(165deg, #5b21b6 0%, #4c1d95 45%, #312e81 100%);
+  padding: 8px 20px 28px;
+  color: #fff;
+}
+
+.tonyworld-body {
+  background: #f3f4f6;
+  padding: 0 16px 24px;
+  border-radius: 28px 28px 0 0;
+  margin-top: -18px;
+  position: relative;
+  z-index: 1;
+}
+
+@media (min-width: 1024px) {
+  .tonyworld-body {
+    padding: 0 0 24px;
+    border-radius: 24px;
+    margin-top: 16px;
+    background: transparent;
+  }
+}
+
+.tonyworld-wallet-card {
+  background: linear-gradient(145deg, rgba(59, 7, 100, 0.85) 0%, rgba(76, 29, 149, 0.9) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 22px;
+  padding: 18px 20px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+.tonyworld-quick-action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-width: 72px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.tonyworld-quick-action-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--tony-purple-mid);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+  transition: transform 0.15s ease;
+}
+
+.tonyworld-quick-action:hover .tonyworld-quick-action-icon {
+  transform: scale(1.04);
+}
+
+.tonyworld-section-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 18px 16px;
+  margin-bottom: 16px;
+  border: 1px solid #eef0f3;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.tonyworld-services-scroll {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.tonyworld-services-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.tonyworld-service-tile {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-width: 76px;
+  text-decoration: none;
+  color: #374151;
+  font-size: 12px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.tonyworld-service-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  border: 1px solid #e9d5ff;
+  background: #faf5ff;
+  color: #6d28d9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tonyworld-offers-viewport {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  border-radius: 1rem;
+}
+
+.tonyworld-offers-track {
+  display: flex;
+  flex-wrap: nowrap;
+  width: 100%;
+  transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: transform;
+}
+
+.tonyworld-offer-slide {
+  flex: 0 0 100%;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.tonyworld-offer-inner {
+  border-radius: 18px;
+  padding: 18px;
+  min-height: 140px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.tonyworld-live-scroll {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.tonyworld-live-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.tonyworld-live-card {
+  flex: 0 0 min(88%, 320px);
+  scroll-snap-align: start;
+}
+
+/* Dark mode — tonyworld dashboard matches app theme */
+html.dark .player-dashboard-tonyworld {
+  --tony-purple: #6d28d9;
+  --tony-purple-mid: #7c3aed;
+}
+
+html.dark .tonyworld-header {
+  background: linear-gradient(165deg, #312e81 0%, #1e1b4b 45%, #0f172a 100%);
+}
+
+html.dark .tonyworld-body {
+  background: #0f172a;
+}
+
+@media (min-width: 1024px) {
+  html.dark .tonyworld-body {
+    background: transparent;
+  }
+}
+
+html.dark .tonyworld-section-card {
+  background: #1e293b;
+  border-color: #334155;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+
+html.dark .tonyworld-service-tile {
+  color: #e2e8f0;
+}
+
+html.dark .tonyworld-service-icon {
+  background: #312e81;
+  border-color: #4c1d95;
+  color: #c4b5fd;
+}
+
+html.dark .tonyworld-live-card {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+html.dark .player-dashboard-tonyworld .tonyworld-section-card h2,
+html.dark .player-dashboard-tonyworld .tonyworld-section-card .font-bold {
+  color: #f1f5f9;
+}
+
+html.dark .player-dashboard-tonyworld .getting-started-panel,
+html.dark .player-dashboard-tonyworld section.tonyworld-section-card.border-violet-100 {
+  background: rgba(49, 46, 129, 0.35) !important;
+  border-color: #4338ca !important;
+}
+
+html.dark .player-dashboard-tonyworld section.tonyworld-section-card.border-violet-100 h2,
+html.dark .player-dashboard-tonyworld section.tonyworld-section-card.border-violet-100 ol {
+  color: #e0e7ff !important;
+}
+
+/* Fun-facts carousel — loved button (avoid html.dark .bg-white override) */
+.tonyworld-love-vote-btn--active {
+  background-color: #ffffff !important;
+  color: #312e81 !important;
+  box-shadow:
+    0 4px 14px rgba(0, 0, 0, 0.2),
+    0 0 0 2px rgba(255, 255, 255, 0.85);
+}
+
+.tonyworld-love-vote-btn--idle {
+  background-color: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.38);
+}
+
+.tonyworld-love-count {
+  display: inline-block;
+  min-width: 1.35rem;
+  padding: 0.15rem 0.45rem;
+  border-radius: 9999px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.tonyworld-love-count--active {
+  background-color: #4c1d95 !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 0 2px #fde047;
+}
+
+.tonyworld-love-count--idle {
+  background-color: rgba(0, 0, 0, 0.35) !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.35);
+}

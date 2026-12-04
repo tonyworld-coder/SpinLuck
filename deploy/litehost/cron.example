@@ -1,0 +1,6 @@
+# LiteHost crons for spinluck.ng (every minute: * * * * *)
+# Domains → api.spinluck.ng lives at ~/api.spinluck.ng (Laravel root, not public/)
+# Replace YOUR_USER and php path (SSH: which php)
+
+* * * * * cd /home/YOUR_USER/api.spinluck.ng && /usr/local/bin/php artisan schedule:run >> /dev/null 2>&1
+* * * * * cd /home/YOUR_USER/api.spinluck.ng && /usr/local/bin/php artisan queue:work database --stop-when-empty --max-time=55 --tries=5 --sleep=1 >> /dev/null 2>&1

@@ -1,0 +1,29 @@
+# SpinLuck — DNS for Gmail sender logo (BIMI) + trustworthy mail
+# Domain: spinluck.ng (adjust if different)
+# Full guide: docs/EMAIL-GMAIL-SENDER-LOGO.md
+
+# --- BIMI (inbox logo URL) ---
+# Host: default._bimi.spinluck.ng
+# Type: TXT
+# Value:
+v=BIMI1; l=https://spinluck.ng/bimi-logo.svg;
+
+# --- DMARC (required before BIMI works) ---
+# Host: _dmarc.spinluck.ng
+# Type: TXT
+# Value (example):
+v=DMARC1; p=quarantine; adkim=s; aspf=s; pct=100; rua=mailto:dmarc@spinluck.ng
+
+# --- SPF (example — use LiteHost’s recommended SPF) ---
+# Host: spinluck.ng (or @)
+# Type: TXT
+# Value:
+v=spf1 include:_spf.litehost.ng ~all
+
+# DKIM: create in LiteHost mail panel (record name varies)
+
+# Server .env (not in zip):
+# MAIL_FROM_ADDRESS=noreply@spinluck.ng
+# MAIL_FROM_NAME=SpinLuck
+# MAIL_LOGO_URL=https://spinluck.ng/email-logo.png
+# MAIL_EHLO_DOMAIN=spinluck.ng

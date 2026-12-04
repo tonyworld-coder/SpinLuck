@@ -1,0 +1,52 @@
+# Environment & secrets (never commit real credentials)
+.env
+.env.*
+!.env.example
+!.env.production.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+!backend/.env.production.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+!frontend/.env.production.example
+!frontend/.env.development.example
+
+# PHP / Laravel
+backend/vendor/
+backend/.phpunit.cache
+backend/.phpunit.result.cache
+backend/public/hot
+backend/public/storage
+backend/storage/*.key
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+zzz.txt
+
+# Deploy bundles (rebuild with scripts/rebuild-deploy-zips.ps1)
+deploy/out/
+
+# Logs & caches
+*.log
+npm-debug.log*
+yarn-error.log*
+backend/bootstrap/cache/*.php
+!backend/bootstrap/cache/.gitignore
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Large vendor inside deploy copies (source of truth is backend/)
+deploy/backend-staging/vendor/

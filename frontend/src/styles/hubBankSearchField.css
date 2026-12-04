@@ -1,0 +1,50 @@
+/* Icon + text search field (Add bank account, Admin → Players). Loaded from index.css so admin routes get these rules. */
+.hub-bank-search-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 10px;
+  padding-left: 0.875rem;
+  padding-right: 0.35rem;
+  border: 1px solid var(--gh-card-border, #e5e7eb);
+  border-radius: 12px;
+  background: var(--gh-bg, #fff);
+}
+
+.hub-bank-search-wrap:focus-within {
+  border-color: #818cf8;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.18);
+}
+
+.hub-bank-search-wrap .hub-bank-search-icon {
+  flex-shrink: 0;
+  color: var(--gh-muted, #9ca3af);
+  pointer-events: none;
+}
+
+.hub-bank-search-wrap input.hub-bank-search-input,
+.hub-modal input.hub-bank-search-input {
+  flex: 1;
+  min-width: 0;
+  width: auto;
+  border: none;
+  box-shadow: none;
+  margin-bottom: 0;
+  padding: 12px 10px 12px 0;
+  font-size: 15px;
+  background: transparent;
+  color: var(--gh-text, #111827);
+}
+
+.hub-bank-search-wrap input.hub-bank-search-input:focus,
+.hub-modal input.hub-bank-search-input:focus {
+  outline: none;
+  border: none;
+  box-shadow: none;
+}
+
+.hub-bank-search-wrap input.hub-bank-search-input::placeholder,
+.hub-modal input.hub-bank-search-input::placeholder {
+  color: var(--gh-muted, #9ca3af);
+  opacity: 0.85;
+}
